@@ -1,0 +1,41 @@
+  html,body{
+        height: 100%;}
+body{background-color: #b0ddee;
+  margin: 0;}
+
+.container{
+    display: flex;
+    background-color: #7DBFD8;}
+
+.container div {
+  background-color: #f1f1f1;
+  color:#000;
+  width: 10vw;
+  margin: 1vw;
+  padding: 1vw;
+  text-align: center;
+  font-size: 2vw;}
+    
+    .parallax{
+        background-image: url("cahssi.jpg");
+        min-height: 60vw;
+        min-width: 30vw;
+          background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;}
+
+  input{
+    border-color: #000;
+    border-radius: 0.5vw;
+    width: 25vw;
+    height: 2vw;
+  }
+  .search{
+    position: sticky;
+    top: 0vw;
+    padding: 0.5vw;
+  text-align: center;}
+
+.button{
+text-decoration: none;}
